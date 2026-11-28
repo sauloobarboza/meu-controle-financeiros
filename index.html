@@ -224,6 +224,107 @@ body[data-theme="dark"] dialog{background:#1c3444;color:#e8f5fc;border-color:#35
 body[data-theme="dark"] .primary{background:linear-gradient(145deg,#83d0f5,#439bc9);border-color:#69bce5;color:#10364d;box-shadow:0 6px 0 #327da7,0 10px 17px rgba(0,0,0,.25),inset 2px 2px 5px rgba(255,255,255,.4)}
 @media(max-width:380px){header{padding:20px 15px 18px}main{padding-left:11px;padding-right:11px}.card{padding:16px;border-radius:19px}.top-summary{padding:17px 13px}.linear-card{padding:15px 10px}}
 
+
+
+/* AQUA PREMIUM — superfícies limpas; relevo 3D reservado aos botões */
+:root{
+ --bg:#f4f9fd;--ink:#18364b;--muted:#71899b;--line:#e1edf5;--card:#fff;
+ --soft:#edf7fd;--month:#e5f4fc;--monthline:#cfe8f6;--blue:#75c5ec;
+ --green:#238b70;--red:#d56f7d;--accent:#69bce8;--accent-soft:#e4f4fc;
+ --shadow:none
+}
+body{background:#f4f9fd;color:#18364b;letter-spacing:-.012em}
+body::before{display:none}
+header{padding:20px 18px;background:#fff;color:#18364b;border-radius:0;box-shadow:0 1px 0 #e5eff6}
+header::after{display:none}
+header h1{font-size:23px;font-weight:800;letter-spacing:-.045em;color:#18364b;text-shadow:none}
+header small{color:#7891a3}
+main{margin:14px auto 0}
+.card,.top-summary,.linear-card{border:1px solid #e5eef5;border-radius:20px;background:#fff;box-shadow:none}
+.card{padding:19px;margin-bottom:13px}
+.top-summary{padding:20px 18px 16px}
+.monthly-metrics{gap:8px}
+.monthly-metrics>div{padding:10px 9px;border:1px solid #edf3f7;border-radius:13px;background:#f7fafc;box-shadow:none}
+.monthly-metrics span{color:#7a91a2}
+.monthly-metrics b{color:#24475e;font-weight:800}
+.result-metric.positive b{color:#238b70}.result-metric.negative b{color:#d56f7d}
+.filters select,input,select,.search{border:1px solid #dceaf3;border-radius:12px;background:#fff;color:#24475e;box-shadow:none}
+input:focus,select:focus{border-color:#8acbec;box-shadow:0 0 0 3px rgba(105,188,232,.14)}
+button,.theme-toggle,.install-button{border-radius:13px;transition:transform .14s ease,box-shadow .14s ease,background .14s ease}
+button{box-shadow:0 2px 0 rgba(42,105,143,.12),0 3px 7px rgba(45,112,150,.07);transform:translateY(-1px)}
+button:active{transform:translateY(1px);box-shadow:0 1px 0 rgba(42,105,143,.12)}
+.theme-toggle,.install-button{border:1px solid #d8eaf5!important;background:linear-gradient(180deg,#fff,#edf7fd)!important;color:#397fa5!important;box-shadow:0 2px 0 #d4e6f1,0 3px 7px rgba(45,112,150,.07),inset 0 1px 0 #fff}
+.actions{gap:8px;margin:13px 0 11px}
+.actions button,.filters button{min-height:44px;border-radius:13px;font-size:12px;font-weight:750}
+.primary{background:linear-gradient(180deg,#83cef1,#69b9e5);border:1px solid #65b5df;color:#123d57;box-shadow:0 3px 0 #4c9fc9,0 5px 9px rgba(62,146,190,.13),inset 0 1px 0 rgba(255,255,255,.75);text-shadow:none}
+.primary:active{transform:translateY(2px);box-shadow:0 1px 0 #4c9fc9,0 2px 4px rgba(62,146,190,.1)}
+.actions button:not(.primary),.filters button{background:linear-gradient(180deg,#fff,#f1f8fc);border:1px solid #dceaf3;color:#397fa5;box-shadow:0 2px 0 #e0ebf2,0 3px 6px rgba(45,112,150,.05),inset 0 1px 0 #fff}
+.search{min-height:46px;border-radius:13px;background:#fff;box-shadow:none}
+.month-head{padding:12px 11px;border:1px solid #dcecf5;border-radius:14px;background:#edf7fc;box-shadow:none}
+.month-name{color:#315f7c}.month-total{color:#7892a4}.month-total b{color:#24475e}
+.month-total input{border:1px solid #dceaf3;border-radius:9px;background:#fff}
+.wrap,.projection-scroll,.linear-scroll{border:1px solid #e3edf4;border-radius:14px;background:#fff;box-shadow:none}
+th{background:#f1f7fb;color:#71899b;font-size:9px}
+td{border-top:1px solid #edf2f6}
+td input{border-radius:8px;color:#24475e}
+td.acc{color:#7c91a0}td input.paid-check{accent-color:#69bce8}
+tr.selected{background:#eef8fd;outline:1px solid #d0eaf7}
+.projection h2{font-size:16px;font-weight:800}
+.projection th{background:#f1f7fb}
+.projection .projection-total{background:#edf7fc}
+.projection button{color:#397fa5}
+.linear-card{padding:18px}
+.linear-heading{border-bottom:1px solid #eaf1f6}
+.linear-heading h2{font-size:20px;color:#24475e}
+.linear-heading select{border:1px solid #dceaf3;border-radius:11px;background:#fff;color:#397fa5;box-shadow:none}
+.linear-scroll{border:1px solid #e3edf4;border-radius:13px;box-shadow:none}
+.linear-table thead th,.linear-table thead th:first-child{background:#eff7fc;color:#64869d}
+.linear-table th:first-child,.linear-table td:first-child{box-shadow:2px 0 4px rgba(35,91,122,.035)}
+.linear-table td input{border:1px solid #e8f0f5;border-radius:8px;background:#fbfdff;color:#24475e}
+.linear-table td input:focus{border-color:#8acbec;background:#fff;box-shadow:0 0 0 2px rgba(105,188,232,.12)}
+.linear-table tbody tr:nth-child(even):not(.total-row) td{background:#fbfdff}
+.linear-table tbody tr:nth-child(even):not(.total-row) td:first-child{background:#f7fbfe}
+.linear-table .spent-row td{background:#f0f8fc;border-top:2px solid #dcecf5}
+.linear-table .spent-row td:first-child{background:#e7f4fb;color:#315f7c}
+.linear-table .profit-row td,.linear-table .profit-row td:first-child{background:#e4f4fc;border-top:2px solid #a9d9f0;color:#28698f}
+.linear-table .plus-row td:first-child{color:#238b70}.linear-table .minus-row td:first-child{color:#d56f7d}
+.bottom-nav{bottom:calc(10px + env(safe-area-inset-bottom));width:min(520px,calc(100% - 22px));gap:3px;padding:6px;border:1px solid #e3edf4;border-radius:19px;background:rgba(255,255,255,.97);box-shadow:0 5px 18px rgba(36,91,122,.10);backdrop-filter:blur(16px)}
+.nav-item{min-height:48px;border-radius:14px;color:#8298a8;box-shadow:none;transform:none}
+.nav-item span{font-size:11px;font-weight:750}
+.nav-item.active{background:#e8f5fc;color:#347fa8;box-shadow:inset 0 0 0 1px #d8edf8;transform:none}
+dialog{border:1px solid #e2edf4;border-radius:19px;box-shadow:0 14px 38px rgba(26,65,88,.16)}
+dialog h3{font-size:19px;font-weight:800}
+.field span{color:#71899b}.modal-actions button{border-radius:12px}
+body[data-theme="dark"]{--bg:#0d1721;--ink:#eaf6ff;--muted:#8ba8bb;--line:#294252;--card:#172b3a;--soft:#20394b;--month:#203d50;--monthline:#31566d;--blue:#a6dffc;--green:#8ad7bd;--red:#f0a0a8;--accent:#a6dffc;--accent-soft:#24465b;--shadow:none;background:#0d1721;color:#eaf6ff}
+body[data-theme="dark"] header{background:#111f2b;color:#eaf6ff;box-shadow:0 1px 0 #263d4d}
+body[data-theme="dark"] header h1{color:#eaf6ff;text-shadow:none}
+body[data-theme="dark"] header small{color:#8ba8bb}
+body[data-theme="dark"] .card,body[data-theme="dark"] .top-summary,body[data-theme="dark"] .linear-card{background:#172b3a;border-color:#294252;box-shadow:none}
+body[data-theme="dark"] .monthly-metrics>div{background:#1d3444;border-color:#2a4659;box-shadow:none}
+body[data-theme="dark"] .monthly-metrics b,body[data-theme="dark"] .month-total b{color:#eaf6ff}
+body[data-theme="dark"] .filters select,body[data-theme="dark"] input,body[data-theme="dark"] select,body[data-theme="dark"] .search{background:#1d3444;color:#eaf6ff;border-color:#345267;box-shadow:none}
+body[data-theme="dark"] .filters button,body[data-theme="dark"] .actions button:not(.primary){background:linear-gradient(180deg,#29485c,#20394b);color:#c5eafa;border-color:#36586e;box-shadow:0 2px 0 #142a38,0 3px 6px rgba(0,0,0,.12),inset 0 1px 0 rgba(255,255,255,.06)}
+body[data-theme="dark"] .theme-toggle,body[data-theme="dark"] .install-button{background:linear-gradient(180deg,#29485c,#20394b)!important;color:#c5eafa!important;border-color:#36586e!important;box-shadow:0 2px 0 #142a38,0 3px 6px rgba(0,0,0,.12),inset 0 1px 0 rgba(255,255,255,.06)}
+body[data-theme="dark"] .primary{background:linear-gradient(180deg,#a6dffc,#78c4e9);border-color:#8ed3f3;color:#15394e;box-shadow:0 3px 0 #4c91b4,0 5px 9px rgba(0,0,0,.16),inset 0 1px 0 rgba(255,255,255,.6)}
+body[data-theme="dark"] .month-head{background:#20394b;border-color:#315268;box-shadow:none}
+body[data-theme="dark"] .month-name{color:#d7effb}body[data-theme="dark"] .month-total{color:#9ab6c8}
+body[data-theme="dark"] .month-total input,body[data-theme="dark"] .linear-table td input{background:#1d3444;color:#eaf6ff;border-color:#345267}
+body[data-theme="dark"] .wrap,body[data-theme="dark"] .projection-scroll,body[data-theme="dark"] .linear-scroll{background:#172b3a;border-color:#294252;box-shadow:none}
+body[data-theme="dark"] th,body[data-theme="dark"] .projection th,body[data-theme="dark"] .linear-table thead th,body[data-theme="dark"] .linear-table thead th:first-child{background:#20394b;color:#a9c7d8}
+body[data-theme="dark"] td{border-color:#294252}
+body[data-theme="dark"] tr.selected{background:#203d50;outline-color:#315b73}
+body[data-theme="dark"] .linear-table tbody tr:nth-child(even):not(.total-row) td{background:#192f3e}
+body[data-theme="dark"] .linear-table tbody tr:nth-child(even):not(.total-row) td:first-child{background:#172b3a}
+body[data-theme="dark"] .linear-table .spent-row td{background:#1d3748}
+body[data-theme="dark"] .linear-table .spent-row td:first-child{background:#203d50;color:#c5eafa}
+body[data-theme="dark"] .linear-table .profit-row td,body[data-theme="dark"] .linear-table .profit-row td:first-child{background:#24465b;color:#c5eafa}
+body[data-theme="dark"] .bottom-nav{background:rgba(23,43,58,.97);border-color:#294252;box-shadow:0 5px 18px rgba(0,0,0,.2)}
+body[data-theme="dark"] .nav-item{color:#8ba8bb}
+body[data-theme="dark"] .nav-item.active{background:#24465b;color:#bce7fb;box-shadow:inset 0 0 0 1px #315b73}
+body[data-theme="dark"] .projection .projection-total{background:#203d50}
+body[data-theme="dark"] dialog{background:#172b3a;color:#eaf6ff;border-color:#345267}
+@media(max-width:380px){header{padding:18px 15px 15px}header h1{font-size:21px}main{padding-left:11px;padding-right:11px}.card{padding:15px;border-radius:17px}.top-summary{padding:16px 13px}.actions button{font-size:11px}.nav-item{gap:3px;padding:6px 3px}.nav-item span{font-size:10px}.linear-card{padding:15px 10px}}
+
 </style></head><body><header><div class="header-inner"><div><h1>Meu Controle</h1><small>Controle financeiro do seu jeito</small></div><div class="header-tools"><button id="installApp" class="install-button" hidden>＋ Instalar app</button><button id="themeToggle" class="theme-toggle" aria-label="Alternar tema">🌙</button></div></div></header><main>
 <section class="card top-summary"><div class="filters"><select id="monthFilter" aria-label="Filtrar mês"></select><button id="newMonth">＋ Mês</button></div><div class="monthly-metrics"><div><span>Entrada</span><b id="summaryIncome">R$ 0,00</b></div><div><span>Gasto</span><b id="summarySpent">R$ 0,00</b></div><div class="result-metric" id="resultMetric"><span>Lucro</span><b id="summaryProfit">—</b></div></div></section>
 <section id="ledgerView" class="view"><div class="actions"><button class="primary" id="addExpense">＋ Nova despesa</button><button class="primary" id="addIncome">＋ Entrada do mês</button><button id="deleteRow">Excluir linha</button><button id="hideIncome">Ocultar entrada</button></div><input class="search" id="search" type="search" placeholder="Pesquisar conta (ex.: MER, mercado...)"><div id="ledger"></div><p class="note">Toque em uma linha para selecioná-la. Edite os campos diretamente. O acumulado é recalculado automaticamente.</p></section>
