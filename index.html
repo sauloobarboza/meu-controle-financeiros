@@ -80,7 +80,7 @@ body[data-theme="dark"] td input.paid-check{accent-color:#64dfa0}
 .linear-scroll{border:1px solid var(--monthline);border-radius:17px;box-shadow:0 7px 22px rgba(20,42,55,.055)}
 .linear-table{min-width:1540px}
 .linear-table th,.linear-table td{width:116px;min-width:116px;padding:11px 9px;border-right:1px solid color-mix(in srgb,var(--line) 75%,transparent)}
-.linear-table th:first-child,.linear-table td:first-child{width:116px;min-width:116px;padding-left:11px;padding-right:8px}
+.linear-table th:first-child,.linear-table td:first-child{width:92px;min-width:92px;padding-left:7px;padding-right:6px;white-space:normal;overflow-wrap:anywhere}
 .linear-table thead th{height:46px;background:linear-gradient(180deg,var(--soft),var(--month));color:var(--muted);font-size:11px;font-weight:850;letter-spacing:.025em}
 .linear-table thead th:first-child{color:var(--ink)}
 .linear-table tbody tr:nth-child(even):not(.total-row) td{background:color-mix(in srgb,var(--soft) 38%,var(--card))}
@@ -102,7 +102,7 @@ body[data-theme="dark"] .linear-table tbody tr:nth-child(even):not(.total-row) t
 body[data-theme="dark"] .linear-table tbody tr:nth-child(even):not(.total-row) td:first-child{background:var(--card)}
 body[data-theme="dark"] .linear-table .spent-row td{background:#1b2c40}
 body[data-theme="dark"] .linear-table .spent-row td:first-child{background:#21364b}
-@media(max-width:380px){.linear-card{padding:15px 10px}.linear-heading h2{font-size:19px}.linear-table{min-width:1510px}.linear-table th:first-child,.linear-table td:first-child{width:108px;min-width:108px;padding-left:9px;padding-right:6px}}
+@media(max-width:380px){.linear-card{padding:15px 10px}.linear-heading h2{font-size:19px}.linear-table{min-width:1510px}.linear-table th:first-child,.linear-table td:first-child{width:84px;min-width:84px;padding-left:6px;padding-right:5px;white-space:normal;overflow-wrap:anywhere}}
 
 </style></head><body><header><div class="header-inner"><div><h1>Meu Controle</h1><small>Controle financeiro do seu jeito</small></div><div class="header-tools"><button id="installApp" class="install-button" hidden>＋ Instalar app</button><button id="themeToggle" class="theme-toggle" aria-label="Alternar tema">🌙</button></div></div></header><main>
 <section class="card top-summary"><div class="filters"><select id="monthFilter" aria-label="Filtrar mês"></select><button id="newMonth">＋ Mês</button></div><div class="monthly-metrics"><div><span>Entrada</span><b id="summaryIncome">R$ 0,00</b></div><div><span>Gasto</span><b id="summarySpent">R$ 0,00</b></div><div class="result-metric" id="resultMetric"><span>Lucro</span><b id="summaryProfit">—</b></div></div></section>
